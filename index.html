@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Онлайн Калькулятор</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="calculator">
+            <h1>Калькулятор</h1>
+            <div class="input-group">
+                <input type="number" id="number1" placeholder="Первое число" step="any">
+            </div>
+            <div class="input-group">
+                <input type="number" id="number2" placeholder="Второе число" step="any">
+            </div>
+            <div class="operations">
+                <button class="operation-btn" onclick="calculate('add')">+</button>
+                <button class="operation-btn" onclick="calculate('subtract')">-</button>
+                <button class="operation-btn" onclick="calculate('multiply')">×</button>
+                <button class="operation-btn" onclick="calculate('divide')">÷</button>
+            </div>
+            <div class="result-container">
+                <div class="result-label">Результат:</div>
+                <div class="result" id="result">0</div>
+            </div>
+            <button class="clear-btn" onclick="clearCalculator()">Очистить</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
